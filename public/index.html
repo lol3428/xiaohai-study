@@ -345,6 +345,7 @@ document.querySelectorAll(".seg button").forEach(function (btn) {
 
 /* 口令面板：云端部署后模型 Key 在服务器上，同学只需输入暗号 */
 function showPass() {
+  $("sub").textContent = "先输口令，再开始聊";
   $("tools").style.display = "none";
   $("intro").style.display = "none";
   const box = document.createElement("div");
