@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+
+# /api/* 交给边缘函数处理，其余静态文件直接由 Netlify 分发
+[[edge_functions]]
+  path = "/api/*"
+  function = "api"
